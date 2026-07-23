@@ -1,6 +1,8 @@
 import re
 import os
 
+import utils.transport
+import utils.session
 def remove_console_logs_from_file(file_path):
     # Read the contents of the file
     with open(file_path, 'r') as file:
